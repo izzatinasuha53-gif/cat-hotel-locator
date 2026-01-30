@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Cat Hotel Theme Colors -->
+    <color name="primary">#FF6B9D</color>          <!-- Soft Pink -->
+    <color name="primary_dark">#E91E63</color>     <!-- Deep Pink -->
+    <color name="accent">#00BCD4</color>           <!-- Cyan -->
+
+    <!-- Background Colors -->
+    <color name="background_light">#FFF5F7</color> <!-- Very Light Pink -->
+    <color name="white">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>     <!-- Almost Black -->
+    <color name="text_secondary">#757575</color>   <!-- Gray -->
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>          <!-- Green -->
+    <color name="warning">#FF9800</color>          <!-- Orange -->
+    <color name="error">#F44336</color>            <!-- Red -->
+
+    <!-- Card & Divider -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+</resources>
